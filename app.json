@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Spendly",
+    "slug": "spendly",
+    "scheme": "spendly",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0B0F19",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.spendly.expensetracker",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Spendly uses Face ID to keep your financial data private."
+      }
+    },
+    "android": {
+      "package": "com.spendly.expensetracker",
+      "predictiveBackGestureEnabled": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F19",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#0B0F19",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#0B0F19"
+          }
+        }
+      ],
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-font",
+      "expo-document-picker",
+      [
+        "expo-notifications",
+        {
+          "color": "#B8F36B",
+          "defaultChannel": "spendly-alerts"
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Spendly uses Face ID to keep your financial data private."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
